@@ -1,4 +1,4 @@
 Welcome to the PhoneBook wiki!
 
-Communication too: Discord
+Communication tool: Discord
 Trello: https://trello.com/b/quSZXPeZ/agile-sprint-board-phonebook
